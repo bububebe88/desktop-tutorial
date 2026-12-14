@@ -1,0 +1,20 @@
+.product-table {
+    border: 2px solid rgb(122, 58, 160);
+    border-collapse: collapse;
+}
+.product-table th, .product-table td{
+    border: 1px solid rgb(122, 58, 160);
+    padding: 5px 7px; /* перший - вертикальний, другий - горизонатльний*/
+}
+.product-table td:first-child { /*псевдо-клас - перший елемент у блоці*/
+    text-align: center;
+}
+.product-table td:nth-child(3) { /*n-й елемент (3) - кожен третій елемент*/
+    text-align: right;
+}
+.product-table tbody tr:nth-child(odd) { /*odd - непарні even - парні елементи*/
+    background-color: #ffb4b4;
+}
+.product-table tbody tr:nth-child(even) { /*odd - непарні even - парні елементи*/
+    background-color: #b4dbff;
+}

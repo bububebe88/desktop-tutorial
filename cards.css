@@ -1,0 +1,176 @@
+.page-header {
+    font-size: 4vw;
+}
+
+.card-headline {
+    font-size: xx-large;
+    padding-top: 7px;
+}
+
+.card-subhead {
+    font-size: x-large;
+    white-space: nowrap;
+}
+
+.spacer {
+    flex: 1;
+}
+
+.cards-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 15px 2%;
+    justify-content: space-between;
+    margin: 10px 10%;
+}
+
+.card {
+    border-radius: 10px;
+    box-shadow: 0 3px 3px 2px #bbb;
+    display: flex;
+    flex-direction: column;
+    height: 350px;
+    width: 250px;
+}
+.card-image {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border-radius: 10px 10px 0 0;
+    height: 40%;
+    width: 100%;
+}
+
+.image-headphones {
+    background-image: url("images/headphones.jpg");
+}
+
+.image-monitor {
+    background-image: url("images/monitor.jpg");
+}
+
+.image-microphone {
+    background-image: url("images/microphone.jpg");
+}
+
+.image-mouse {
+    background-image: url("images/mouse.jpg");
+}
+
+.image-keyboard {
+    background-image: url("images/keyboard.jpg");
+}
+
+.image-speaker {
+    background-image: url("images/speaker.jpg");
+}
+
+.image-webcam {
+    background-image: url("images/webcam.jpg");
+}
+
+.image-gamepad {
+    background-image: url("images/gamepad.jpg");
+}
+
+.card-headline, .card-subhead, .card-text {
+    padding-left: 10px;
+    padding-right: 10px;
+}
+.card-headline {
+    font-size: xx-large;
+    padding-top: 7px;
+}
+.card-subhead {
+    font-size: x-large;
+}
+.card-text {
+    flex: 1;
+    padding-top: 14px;
+}
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 8px 10px;
+    gap: 5px;
+}
+.card-button {
+    border:2px solid transparent;
+    border-radius: 5px;
+    font-size: x-large;
+}
+.card-button:hover {
+    background-color: orange;
+}
+.card-button:active {
+    border: 2px solid rgb(158, 99, 50);
+}
+.card-price {
+    display: flex;
+    flex-direction: column;
+}
+.card-price-discount {
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    gap: 4px;
+}
+.card-price-old {
+    color: #9e9e9e;
+    font-size: small;
+    text-decoration: line-through;
+}
+.card-price-actual {
+    color:crimson;
+    font-size: large;
+    font-weight: 700;
+}
+.card-price-percent {
+    background-color: rgb(238, 106, 89);
+    color:snow;
+    font-weight: 600;
+    font-size: small;
+    border-radius: 50%;
+    padding: 1px 3px;
+}
+
+.card-actions {
+     display: flex;
+    gap: 5px;
+    margin: 0;
+}
+
+.favorite-button {
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.favorite-button {
+    background-color: orange;
+    color: white;
+}
+
+.buy-button {
+    background-color: orange;
+    color: white;
+}
+
+.favorite-button:hover,
+.buy-button:hover {
+    opacity: 0.8;
+}
+
+.favorite-button {
+    border: none;
+    border-radius: 5px;
+    padding: 7px 10px;
+    font-size: 14px;
+    cursor: pointer;
+    white-space: nowrap
+}

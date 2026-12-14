@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Елементи HTML-форм</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef2f7;
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #263b5e;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+        }
+
+        th, td {
+            border: 1px solid #aac5ca;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #34756a;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #e6f7ed;
+        }
+
+        tr:hover {
+            background-color: #d2e3f5;
+        }
+
+        input, select, textarea {
+            padding: 7px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Елементи HTML-форм</h1>
+
+<table>
+    <tr>
+        <th>Назва елемента</th>
+        <th>Призначення</th>
+        <th>Приклад</th>
+    </tr>
+
+    <tr>
+        <td>Text</td>
+        <td>Введення звичайного тексту</td>
+        <td><input type="text" placeholder="Ваше ім'я"></td>
+    </tr>
+
+    <tr>
+        <td>Password</td>
+        <td>Введення пароля</td>
+        <td><input type="password" placeholder="Пароль"></td>
+    </tr>
+
+    <tr>
+        <td>Email</td>
+        <td>Введення електронної пошти</td>
+        <td><input type="email" placeholder="Email"></td>
+    </tr>
+
+    <tr>
+        <td>Number</td>
+        <td>Введення чисел</td>
+        <td><input type="number" min="0" max="100"></td>
+    </tr>
+
+    <tr>
+        <td>Date</td>
+        <td>Вибір дати</td>
+        <td><input type="date"></td>
+    </tr>
+
+    <tr>
+        <td>Time</td>
+        <td>Вибір часу</td>
+        <td><input type="time"></td>
+    </tr>
+
+    <tr>
+        <td>Color</td>
+        <td>Вибір кольору</td>
+        <td><input type="color"></td>
+    </tr>
+
+    <tr>
+        <td>Range</td>
+        <td>Вибір значення за допомогою повзунка</td>
+        <td><input type="range"></td>
+    </tr>
+
+    <tr>
+        <td>Checkbox</td>
+        <td>Вибір одного або декількох пунктів</td>
+        <td><input type="checkbox"> Погоджуюсь</td>
+    </tr>
+
+    <tr>
+        <td>Radio</td>
+        <td>Вибір одного варіанта</td>
+        <td>
+            <input type="radio" name="gender"> Чоловік
+            <input type="radio" name="gender"> Жінка
+        </td>
+    </tr>
+
+    <tr>
+        <td>File</td>
+        <td>Завантаження файлу</td>
+        <td><input type="file"></td>
+    </tr>
+
+    <tr>
+        <td>Tel</td>
+        <td>Введення номера телефону</td>
+        <td><input type="tel" placeholder="+380"></td>
+    </tr>
+
+    <tr>
+        <td>URL</td>
+        <td>Введення адреси вебсайту</td>
+        <td><input type="url" placeholder="https://example.com"></td>
+    </tr>
+
+    <tr>
+        <td>Month</td>
+        <td>Вибір місяця та року</td>
+        <td><input type="month"></td>
+    </tr>
+
+    <tr>
+        <td>Search</td>
+        <td>Поле для пошуку інформації</td>
+        <td><input type="search" placeholder="Пошук..."></td>
+    </tr>
+
+</table>
+
+</body>
+</html>

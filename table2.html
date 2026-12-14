@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Кольорова таблиця</title>
+
+    <style>
+        table {
+            width: 60%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #444;
+            color: white;
+        }
+
+        tr:nth-child(odd) {
+            background-color: lightblue;
+        }
+
+        tr:nth-child(even) {
+            background-color: lightyellow;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Моя таблиця</h2>
+
+    <table>
+        <tr>
+            <th>№</th>
+            <th>Предмет</th>
+            <th>Оцінка</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>Математика</td>
+            <td>11</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Інформатика</td>
+            <td>12</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Біологія</td>
+            <td>10</td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td>Фізика</td>
+            <td>9</td>
+        </tr>
+    </table>
+
+</body>
+</html>

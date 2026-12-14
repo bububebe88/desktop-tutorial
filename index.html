@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web core</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+         body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #faf7f5;
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #701f38;
+        }
+
+        .a-container {
+            max-width: 650px;
+            margin: 30px auto;
+            border: 2px solid #701f38;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .a-container a {
+            display: block;
+            padding: 16px 22px;
+            color: #3b3032;
+            text-decoration: none;
+            font-weight: 400;
+            border-bottom: 1px solid #701f38;
+        }
+
+         .a-container a:nth-child(odd) {
+            background-color: #f6dfe5;
+        }
+
+        .a-container a:nth-child(even) {
+            background-color: #fffaf4;
+        }
+
+        /* Нумерація */
+        .a-container {
+            counter-reset: projects;
+        }
+
+        .a-container a::before {
+            counter-increment: projects;
+            content: counter(projects) ". ";
+            font-weight: 700;
+            color: #701f38;
+        }
+
+        /* Прибираємо нижню лінію останнього рядка */
+        .a-container a:last-child {
+            border-bottom: none;
+        }
+
+        /* Ефект при наведенні */
+        .a-container a:hover {
+            background-color: #e9c1ce;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Основи Web: CSS, HTML</h1>
+
+    <div class="a-container">
+        <a href="intro.html">Знайомство з HTML</a>
+        <a href="css.html">Каскадні таблиці стилів</a>
+        <a href="forms.html">Форми</a>
+        <a href="tables.html">Таблиці</a>
+        <a href="typo.html">Типографія</a>
+        <a href="battery.html">Псевдоелементи</a>
+        <a href="flex.html">Flex</a>
+        <a href="cards.html">Картки і макети</a>
+    </div>
+</body>
+</html>
