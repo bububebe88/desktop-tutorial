@@ -1,0 +1,25 @@
+.a-container {
+    max-width: 650px;
+    margin: 30px auto;
+    border: 2px solid #701f38;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.a-container a:nth-child(odd) {
+    background-color: #f6dfe5;
+}
+
+.a-container a:nth-child(even) {
+    background-color: #fffaf4;
+}
+
+.a-container {
+    counter-reset: projects;
+}
+
+.a-container a::before {
+    counter-increment: projects;
+    content: counter(projects) ". ";
+    font-weight: 700;
+}

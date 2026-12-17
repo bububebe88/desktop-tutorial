@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Радіокнопки</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        .option {
+            display: block;
+            padding: 15px;
+            margin: 10px 0;
+            border: 2px solid transparent;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .option:has(input:checked) {
+            border: 2px solid blue;
+            background-color: #eaf3ff;
+        }
+
+        input {
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Оберіть улюблену мову програмування:</h2>
+
+    <label class="option">
+        <input type="radio" name="language" value="HTML">
+        HTML
+    </label>
+
+    <label class="option">
+        <input type="radio" name="language" value="CSS">
+        CSS
+    </label>
+
+    <label class="option">
+        <input type="radio" name="language" value="JavaScript">
+        JavaScript
+    </label>
+
+    <label class="option">
+        <input type="radio" name="language" value="Python">
+        Python
+    </label>
+
+</body>
+</html>

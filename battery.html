@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo Elements</title>
+    <style>
+        .battery {
+            width: 150px;
+            height: 40px;
+            border: 2px solid darkgray;
+            position: relative;
+        }
+        .battery::after{ 
+            content: "";
+            position: absolute;
+            height: 20px;
+            width: 10px;
+            background-color: darkgray;
+            right: -12px;
+            top: 10px;
+        }
+        .full::before {
+            content:"";
+            display:block;
+            height:90%;
+            left:3px;
+            position:absolute;
+            top:5%;
+            z-index: -1;
+        }
+        .full::before {
+            background-color: green;
+            width: 75%;
+        }
+        .middle::before {
+            background-color: yellow;
+            width: 45%;
+        }
+        .middle::before {
+            background-color: red;
+            width: 10%;
+        }
+        .full {
+            height:20px;
+            padding: 10px 60px;
+            width:50px;
+        }
+        .middle {
+            height:20px;
+            padding: 10px 60px;
+            width:110px;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Псевдоелементи</h1>
+    <p>
+        Окрім псевдоклаасів, що задають стилі, існують ще і псевдоелементи, які дозволять розширювати будову данного елементу. 
+        Назви псевдоелементів починаються з двокрапки, наприклад, <code>::after</code>
+    </p>
+    <div class="battery"></div>
+</body>
+</html>
